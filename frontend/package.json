@@ -25,7 +25,7 @@
     "@embedpdf/plugin-rotate": "^2.8.0",
     "@embedpdf/plugin-scroll": "^2.8.0",
     "@embedpdf/plugin-search": "^2.8.0",
-    "@embedpdf/plugin-selection": "^2.8.0",
+    "@embedpdf/plugin-selection": "^2.14.1",
     "@embedpdf/plugin-spread": "^2.8.0",
     "@embedpdf/plugin-thumbnail": "^2.8.0",
     "@embedpdf/plugin-tiling": "^2.8.0",
