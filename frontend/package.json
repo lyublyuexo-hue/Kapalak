@@ -16,7 +16,7 @@
     "@embedpdf/plugin-bookmark": "^2.8.0",
     "@embedpdf/plugin-document-manager": "^2.8.0",
     "@embedpdf/plugin-export": "^2.8.0",
-    "@embedpdf/plugin-history": "^2.8.0",
+    "@embedpdf/plugin-history": "^2.14.1",
     "@embedpdf/plugin-interaction-manager": "^2.8.0",
     "@embedpdf/plugin-pan": "^2.8.0",
     "@embedpdf/plugin-print": "^2.8.0",
