@@ -269,3 +269,4 @@ docs/type3/signatures/
 *.jar
 *.war
 *.zip
+jdk-26.0.1.jdk/
